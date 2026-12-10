@@ -738,6 +738,99 @@ const rawNewsData = [
         content: `<p>Denov Tadbirkorlik va Pedagogika universitetida IT Community of Uzbekistan tomonidan navbatdagi Roadshow tadbiri tashkil etildi. Tadbirda Termiz shahridagi Prezident maktabi o‘quvchilari ham faol ishtirok etib, o‘z bilim va salohiyatlarini namoyon etishdi hamda bir qancha sovrinli o‘rinlarni qo‘lga kiritishdi!</p>
             <p>Roadshow doirasida Huawei, Uzum, School 21, WomanTech kabi yetakchi kompaniya va tashkilotlar vakillari ham ishtirok etib, o‘z tajribalari bilan o‘rtoqlashdilar. Shuningdek, spikerlar tomonidan sun’iy intellekt (AI), freelancing, startaplar, zamonaviy texnologiyalar va IT sohasidagi istiqbolli imkoniyatlar haqida qiziqarli ma’ruzalar taqdim etildi.</p>
             <p>Bunday tadbirlar yoshlarning texnologiyalarga bo‘lgan qiziqishini oshirish, soha mutaxassislari bilan muloqot qilish, yangi bilim va tajribalar orttirish uchun muhim platforma hisoblanadi.</p>`
+    },
+    {
+        id: 33,
+        title: "Termiz şahridagi Prezident maktabida Yangi yil şukuhi!",
+        date: "8 Dekabr, 2026",
+        category: "Ma'naviyat",
+        image: "/images/obloshka.jpg",
+        images: ["/images/obloshka.jpg"],
+        video: "/images/yangi_yil_01.mp4",
+        desc: "Bayramona kayfiyat, kötarinki ruh va yangi yil möjizalariga tayyorgarlik! Archa bezatiş jarayonida har bir bezakka mehr, har bir lahzaga özgaça zavq mujassam.",
+        content: `
+            <p>Bayramona kayfiyat, kötarinki ruh va yangi yil möjizalariga tayyorgarlik!</p>
+            <p>Archa bezatiş jarayonida har bir bezakka mehr, har bir lahzaga özgaça zavq mujassam.</p>
+            <p>Yangi yil nafasi qalblarga quvonç, xonadonlarga fayz-u baraka olib kelsin!</p>
+        `
+    },
+    {
+        id: 34,
+        title: "Agentlik tizimidagi maktab öquvçilari xalqaro olimpiadada sovrindor böldi",
+        date: "9 Dekabr, 2026",
+        category: "Olimpiada",
+        image: "/images/xalqaro_00.jpg",
+        images: [
+            "/images/xalqaro_00.jpg",
+            "/images/xalqaro_01.jpg",
+            "/images/xalqaro_02.jpg"
+        ],
+        desc: "Bolgariya poytaxti Sofiya şahrida ötgan 23-Xalqaro yoşlar tabiiy fanlar olimpiadasida (IJSO 2026) Özbekiston terma jamoasi 4 ta bronza medalini qölga kiritdi.",
+        content: `
+            <p>Avvalroq Bolgariya poytaxti Sofiya şahrida 23-Xalqaro yoşlar tabiiy fanlar olimpiadasi (IJSO 2026) bölib ötayotgani haqida <a href="https://t.me/piimauz/33616" target="_blank" rel="noopener noreferrer" class="text-[#0088cc] hover:underline font-semibold">xabar bergan edik.</a></p>
+            <p>Bugun öz yakuniga yetgan nufuzli musobaqada dunyoning 48 ta davlatidan jami 288 nafar iqtidorli öquvçi iştirok etib, fizika, kimyo va biologiya fanlari böyiça nazariy hamda amaliy bilimlarini sinovdan ötkazdi.</p>
+            <p>Quvonarlisi, Özbekiston terma jamoasi safida iştirok etgan 6 nafar öquvçidan 4 nafari sovrindorlar qatoridan joy oldi. Mamlakatimiz şarafini munosib himoya qilgan yoşlarimiz 4 ta bronza medalini qölga kiritdi.</p>
+            <p><b>Bronza medali sohiblari:</b></p>
+            <ul>
+                <li>✔️ Jasurbek Murodullayev — Navoiy viloyati, Navoiy şahridagi Prezident maktabi öquvçisi;</li>
+                <li>✔️ Uluğbek Botirboyev — Xorazm viloyati, Urganç tumanidagi ixtisoslaştirilgan maktab öquvçisi;</li>
+                <li>✔️ Asadbek Abdullayev — Toşkent şahridagi Prezident maktabi öquvçisi;</li>
+                <li>✔️ Ğolib Xidirov — Toşkent şahri, Olmazor tumanidagi ixtisoslaştirilgan maktab öquvçisi.</li>
+            </ul>
+            <p>Mazkur natija öquvçilarimizning tabiiy fanlar böyiça bilim va salohiyati, puxta tayyorgarligi hamda ustozlarining fidokorona mehnati samarasidir.</p>
+            <p>Olimpiadaning yopiliş marosimida yana bir muhim voqea yuz berdi: IJSO bayroği ramziy tarzda Özbekistonga topşirildi.</p>
+            <p><b>Demak, 2027-yilda 24-Xalqaro yoşlar tabiiy fanlar olimpiadasiga Özbekiston mezbonlik qiladi!</b></p>
+            <p>Bu esa mamlakatimiz yoşlarining xalqaro ilmiy maydondagi iştirokini yanada kengaytiriş, iqtidorli öquvçilarni qöllab-quvvatlaş va tabiiy fanlarga bölgan qiziqişni oşiriş yölida muhim imkoniyatdir.</p>
+            <p>Medal sohiblarini, ularning ustozlari va ota-onalarini erişilgan yutuq bilan samimiy muborakbod etamiz!</p>
+            <hr class="my-6 border-slate-200" />
+            <p><b>Students of schools under the Agency win medals at an international olympiad</b></p>
+            <p>As previously reported, the 23rd International Junior Science Olympiad (IJSO 2026) was held in Sofia, the capital of Bulgaria. The prestigious competition, which concluded today, brought together 288 talented students from 48 countries around the world. Participants tested their theoretical knowledge and practical skills in physics, chemistry and biology.</p>
+            <p>We are pleased to announce that four of the six students representing Uzbekistan’s national team were among the medal winners. Our young participants proudly represented the country and secured four bronze medals.</p>
+            <p><b>Bronze medalists:</b></p>
+            <ul>
+                <li>✔️ Jasurbek Murodullayev — student of the Presidential School in Navoi, Navoi Region;</li>
+                <li>✔️ Ulugbek Botirboyev — student of the specialized school in Urganch District, Khorezm Region;</li>
+                <li>✔️ Asadbek Abdullayev — student of the Presidential School in Tashkent;</li>
+                <li>✔️ G‘olib Xidirov — student of the specialized school in Almazar District, Tashkent.</li>
+            </ul>
+            <p>These achievements are the result of our students’ strong knowledge and abilities in natural sciences, thorough preparation, and the dedicated efforts of their teachers.</p>
+            <p>Another significant moment took place during the closing ceremony of the Olympiad: the IJSO flag was symbolically handed over to Uzbekistan.</p>
+            <p><b>This means that Uzbekistan will host the 24th International Junior Science Olympiad in 2027!</b></p>
+            <p>This will provide an important opportunity to further expand the participation of young people from Uzbekistan in the international scientific arena, support talented students, and promote greater interest in natural sciences.</p>
+            <p>We sincerely congratulate the medalists, their teachers and parents on this achievement and wish them continued success in future international science olympiads!</p>
+        `
+    },
+    {
+        id: 35,
+        title: "Respublikamizdagi barça Prezident maktablarida I semestr yakuni munosabati bilan imtihon jarayonlariga start berildi.",
+        date: "9 Dekabr, 2026",
+        category: "Ilm-fan",
+        image: "/images/imtihonlar2.jpg",
+        images: ["/images/imtihonlar2.jpg"],
+        video: "/images/imtihonlar.mp4",
+        desc: "Respublikamizdagi barça Prezident maktablarida I semestr yakuni munosabati bilan imtihon jarayonlariga start berildi. Termiz şahridagi Prezident maktabida ham imtihonlar qizğin ötkazilmoqda.",
+        content: `
+            <p>Respublikamizdagi barça Prezident maktablarida I semestr yakuni munosabati bilan imtihon jarayonlariga start berildi.</p>
+            <p>Jumladan, Termiz şahridagi Prezident maktabida ham imtihonlar belgilangan tartib asosida, qizğin ötkazilmoqda.</p>
+        `
+    },
+    {
+        id: 36,
+        title: "ÇEF TALENT — loyihamizning navbatdagi soni!",
+        date: "9 Dekabr, 2026",
+        category: "Ma'naviyat",
+        image: "/images/chef.jpg",
+        images: ["/images/chef.jpg"],
+        video: "/images/chef.mp4",
+        desc: "Loyihamizning bu galgi mehmoni — 11-sinf öquvçisi Uralova Jasmina! Uşbu sonimizda Jasmina özining pazandalik mahoratini namoyiş etib, bayramona şirinliklar tayyorladi.",
+        content: `
+            <p>Loyihamizning bu galgi mehmoni — 11-sinf öquvçisi Uralova Jasmina!</p>
+            <p>Uşbu sonimizda Jasmina özining pazandalik mahoratini namoyiş etib, Yangi yil dasturxoniga özgaça fayz bağişlaydigan bayramona şirinliklar tayyorladi.</p>
+            <p>Şuningdek, suhbat davomida uning erişgan yutuqlari, bilim va salohiyati, kelajakdagi maqsadlari hamda yoşlar uçun yaratilgan imkoniyatlar haqida söz yuritdik.</p>
+            <p>Zero, har bir yoşning öziga xos iqtidori bor. Muhimi, uni kaşf etiş va namoyon qiliş uçun imkoniyat yaratişdir!</p>
+            <p><b>ÇEF TALENT — Iqtidorni kaşf etamiz, mahoratni namoyon qilamiz!</b></p>
+            <p>Yangi sonimizni tomoşa qiling va Jasminaning ijodiy mahoratidan bahramand böling!</p>
+        `
     }
 ];
 

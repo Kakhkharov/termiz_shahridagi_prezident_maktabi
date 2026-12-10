@@ -4,6 +4,33 @@ import { getAssetPath } from '../utils/assets';
 
 const videoData = [
     {
+        id: 19,
+        title: "ÇEF TALENT — loyihamizning navbatdagi soni!",
+        date: "2026-12-09T14:00:00",
+        duration: "07:37",
+        thumbnail: "/images/chef.jpg",
+        video: "/images/chef.mp4",
+        views: "1.2k"
+    },
+    {
+        id: 18,
+        title: "Respublikamizdagi barça Prezident maktablarida I semestr yakuni munosabati bilan imtihon jarayonlariga start berildi.",
+        date: "2026-12-09T10:00:00",
+        duration: "00:34",
+        thumbnail: "/images/imtihonlar2.jpg",
+        video: "/images/imtihonlar.mp4",
+        views: "1.5k"
+    },
+    {
+        id: 17,
+        title: "Termiz şahridagi Prezident maktabida Yangi yil şukuhi!",
+        date: "2026-12-08T12:00:00",
+        duration: "00:43",
+        thumbnail: "/images/obloshka.jpg",
+        video: "/images/yangi_yil_01.mp4",
+        views: "1.8k"
+    },
+    {
         id: 13,
         title: "Ilm, innovatsiya va hamkorlik: Prezident maktabi Denov institutiga tashrif buyurdi",
         date: "2026-11-23T10:00:00",
